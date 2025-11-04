@@ -1,0 +1,26 @@
+# Binários Sui (devem ser instalados localmente)
+sui
+suiup
+
+# Documentação do suiup (não relacionada ao projeto)
+Changes.md
+
+# Arquivos de build do Move
+**/build/
+**/.sui/
+**/Move.lock
+
+# Node modules (se houver projetos JS/TS)
+**/node_modules/
+
+# Arquivos de sistema
+.DS_Store
+*.swp
+*.swo
+*~
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
